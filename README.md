@@ -61,6 +61,27 @@ Displayed the 15 longest trips and compared their ranking results.
 - Window Functions
 - CTE (Common Table Expression)
 
+### Advanced SQL Window Functions – Part 2
+
+**File:** `auto_windows_part2.sql`
+
+This file contains advanced SQL window function queries using daily trip fare data.
+
+**Topics Covered:**
+
+- **LAG():** Finds the previous day's total fare.
+- **LEAD():** Finds the next day's total fare and filters days where the next day's fare is below 85% of the current day's fare.
+- **Running Total:** Calculates cumulative fare for all 90 days.
+- **7-Day Moving Average:** Calculates the average fare over the current day and previous 6 days.
+
+**Key Results:**
+- Daily records: 90
+- Previous day fare analysis: First 15 days
+- Days matching the 85% condition: 19
+- Running total and 7-day moving average report: 90 rows
+
+**SQL Concepts Used:** CTE, LAG(), LEAD(), SUM() OVER(), AVG() OVER(), ORDER BY, ROWS BETWEEN.
+
 ## Tools Used
 
 - Python
